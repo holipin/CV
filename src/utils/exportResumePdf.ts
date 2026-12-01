@@ -294,21 +294,33 @@ export function exportResumePdf(): string {
 
 export const TALENT_PROFILE_PPTX_FILE_NAME =
     "TalentProfile_Simple_LI_PIN_HO.pptx";
-export function downloadTalentProfilePptx(
+
+export async function downloadTalentProfilePptx(
     fileName: string = TALENT_PROFILE_PPTX_FILE_NAME
-): string {
+): Promise<string> {
     const pathnameBase = window.location.pathname.startsWith("/CV")
         ? "/CV/"
         : "/";
-    const href = `${pathnameBase}docs/${fileName}`;
+    const fileUrl = `${pathnameBase}docs/${fileName}`;
+
+    const response = await fetch(fileUrl);
+    if (!response.ok) {
+        throw new Error(`Failed to fetch ${fileName} (status ${response.status})`);
+    }
+
+    const blob = await response.blob();
+    const blobUrl = URL.createObjectURL(blob);
 
     const link = document.createElement("a");
-    link.href = href;
+    link.href = blobUrl;
     link.download = fileName;
     link.rel = "noopener";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
+
+    // Clean up memory after the browser starts the download
+    setTimeout(() => URL.revokeObjectURL(blobUrl), 1000);
 
     return fileName;
 }

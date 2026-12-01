@@ -44,16 +44,16 @@ export const ResumeSection: React.FC<ResumeSectionProps> = ({ onCopyToast }) => 
             </div>
                       <button
                           type="button"
-                          onClick={(e) => {
+                          onClick={async (e) => {
                               e.stopPropagation();
-                              const fileName = downloadTalentProfilePptx();
+                              const fileName = await downloadTalentProfilePptx();
                               onCopyToast(`Downloaded ${fileName}`);
                           }}
                           className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-rose-500 text-white text-xs font-semibold shadow-lg shadow-rose-500/20 transition hover:bg-rose-400 focus:outline-none focus:ring-2 focus:ring-rose-300 focus:ring-offset-2 focus:ring-offset-slate-950"
                           aria-label="Download Talent Profile PPTX"
                       >
                           <Download className="w-4 h-4" />
-                          <span>Download Resume</span>
+                          <span>Download PPTX</span>
                       </button>
           </div>
         </div>
