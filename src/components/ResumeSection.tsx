@@ -53,7 +53,7 @@ export const ResumeSection: React.FC<ResumeSectionProps> = ({ onCopyToast }) => 
                           aria-label="Download Talent Profile PPTX"
                       >
                           <Download className="w-4 h-4" />
-                          <span>Download PPTX</span>
+                          <span>Export 2min PPT</span>
                       </button>
           </div>
         </div>

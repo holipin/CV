@@ -68,7 +68,7 @@ export const Hero: React.FC<HeroProps> = () => {
               variant="secondary"
               icon={<FileText className="w-4 h-4 text-rose-400" />}
             >
-              View Executive Resume
+              View 2min Resume
             </ActionButton>
           </div>
 

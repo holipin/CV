@@ -38,7 +38,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
     { label: 'Skills', href: '#skills', id: 'nav-skills' },
     { label: 'Experience', href: '#experience', id: 'nav-experience' },
     { label: 'Delivered Projects', href: '#projects', id: 'nav-projects' },
-    { label: 'Executive Resume', href: '#resume', id: 'nav-resume' },
+    { label: '2min Resume', href: '#resume', id: 'nav-resume' },
   ];
 
   return (
@@ -147,7 +147,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
               onClick={() => setMobileMenuOpen(false)}
               className="w-full flex items-center justify-center gap-2 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-sm border border-slate-700"
             >
-              View Executive Resume
+              View 2min Resume
             </a>
           </div>
         </div>

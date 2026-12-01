@@ -275,7 +275,7 @@ export function exportResumePdf(): string {
         doc.setFontSize(7.8);
         doc.setTextColor(148, 163, 184);
         doc.text(
-            `${sanitizePdfText(RESUME_DATA.name)} — Executive Resume`,
+            `${sanitizePdfText(RESUME_DATA.name)} — 2min Resume`,
             marginX,
             pageHeight - 8
         );
@@ -293,7 +293,7 @@ export function exportResumePdf(): string {
 }
 
 export const TALENT_PROFILE_PPTX_FILE_NAME =
-    "TalentProfile_Simple_LI_PIN_HO.pptx";
+    "TalentProfile_2min_LI_PIN_HO.pptx";
 
 export async function downloadTalentProfilePptx(
     fileName: string = TALENT_PROFILE_PPTX_FILE_NAME
