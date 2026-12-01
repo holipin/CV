@@ -291,3 +291,24 @@ export function exportResumePdf(): string {
     doc.save(safeFileName);
     return safeFileName;
 }
+
+export const TALENT_PROFILE_PPTX_FILE_NAME =
+    "TalentProfile_Simple_LI_PIN_HO.pptx";
+export function downloadTalentProfilePptx(
+    fileName: string = TALENT_PROFILE_PPTX_FILE_NAME
+): string {
+    const pathnameBase = window.location.pathname.startsWith("/CV")
+        ? "/CV/"
+        : "/";
+    const href = `${pathnameBase}docs/${fileName}`;
+
+    const link = document.createElement("a");
+    link.href = href;
+    link.download = fileName;
+    link.rel = "noopener";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+
+    return fileName;
+}

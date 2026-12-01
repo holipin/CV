@@ -12,8 +12,7 @@ import {
 import { RESUME_DATA, RESUME_HEADER } from '../data/portfolioData';
 import { EXPERIENCES } from '../data/portfolioExperienceData';
 import { PROJECTS } from '../data/portfolioProjectData';
-import { exportResumePdf } from '../utils/exportResumePdf';
-
+import { exportResumePdf, downloadTalentProfilePptx } from '../utils/exportResumePdf';
 interface ResumeSectionProps {
   onCopyToast: (msg: string) => void;
 }
@@ -43,18 +42,19 @@ export const ResumeSection: React.FC<ResumeSectionProps> = ({ onCopyToast }) => 
               <ShieldCheck className="w-4 h-4 text-emerald-400" />
               <span>{RESUME_HEADER.verificationBadge}</span>
             </div>
-            <button
-              type="button"
-              onClick={() => {
-                const fileName = exportResumePdf();
-                onCopyToast(`Resume exported as ${fileName}`);
-              }}
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-rose-500 text-white text-xs font-semibold shadow-lg shadow-rose-500/20 transition hover:bg-rose-400 focus:outline-none focus:ring-2 focus:ring-rose-300 focus:ring-offset-2 focus:ring-offset-slate-950"
-              aria-label="Download executive resume as PDF"
-            >
-              <Download className="w-4 h-4" />
-              <span>Export PDF</span>
-            </button>
+                      <button
+                          type="button"
+                          onClick={(e) => {
+                              e.stopPropagation();
+                              const fileName = downloadTalentProfilePptx();
+                              onCopyToast(`Downloaded ${fileName}`);
+                          }}
+                          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-rose-500 text-white text-xs font-semibold shadow-lg shadow-rose-500/20 transition hover:bg-rose-400 focus:outline-none focus:ring-2 focus:ring-rose-300 focus:ring-offset-2 focus:ring-offset-slate-950"
+                          aria-label="Download Talent Profile PPTX"
+                      >
+                          <Download className="w-4 h-4" />
+                          <span>Download Resume</span>
+                      </button>
           </div>
         </div>
 
