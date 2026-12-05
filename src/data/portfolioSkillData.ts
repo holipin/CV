@@ -153,8 +153,8 @@ export const SKILLS: SkillItem[] = [
     level: 94,
     years: 3,
     featured: true,
-    description: 'Integrating Gemini 2.5 and LLM APIs for automated performance diagnostics, capacity planning, and intelligent triage pipelines.',
-    tags: ['Vibe Coding', 'LLM API', 'Google AI Studio', 'Predictive Analysis', 'AI Prompts'],
+      description: 'Embed AI workflows into production tools using local ML.NET supervised models and LLM API integrations for automated analysis and decision-making.',
+      tags: ['Vibe Coding', 'AI Engineering', 'Context Engineering', 'Predictive Analysis'],
   },
   {
     name: 'Supervised Training & Telemetry Models',
@@ -200,7 +200,7 @@ export const SKILLS: SkillItem[] = [
     level: 92,
     years: 10,
     featured: false,
-    description: 'Custom CMS architecture, theme and plugin customization, database optimizations, and secure multi-site installations.',
+    description: 'Build business workflow with CMS or PHP custom code . Theme and plugin customization, database optimizations, and secure multi-site installations. Payment gateway integration.',
     tags: ['WordPress', 'CMS', 'PHP', 'Cpanel', 'MySQL'],
   },
 
