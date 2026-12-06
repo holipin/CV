@@ -72,7 +72,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
               </span>
             </div>
             <span className="text-xs text-slate-400 hidden sm:block">
-               Principal Systems Architect + Fullstack Dev
+                 Staff Software Engineer | Full Stack Developer | Solutions Engineer
             </span>
           </div>
         </a>

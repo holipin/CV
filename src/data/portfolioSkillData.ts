@@ -139,7 +139,7 @@ export const SKILLS: SkillItem[] = [
   {
     name: 'React & Angular Ecosystem',
     category: 'SaaS',
-    level: 65,
+    level: 75,
     years: 2,
     featured: false,
     description: 'Single-page application frontends, component lifecycle, reactive state management, and modern REST API consuming clients.',

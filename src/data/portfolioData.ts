@@ -49,7 +49,7 @@ export const RESUME_DATA = {
     'SaaS - Backend & Development: .NET Core, C#, ASP.NET, REST APIs, Python, Blazor, ORM, PowerShell, VBS, ',
     'SaaS - AI: LLM API Integration , Context Injection & Prompt Engineering , Supervised ML Model , AI Pair Programming',
     'SaaS - Unit Test: Xunit , Selenium',
-    'PaaS - System Engineering: Wordpress , MS PowerAutomate , Salesforce , SharePoints , MS PowerApp , PowerBI',
+    'PaaS - System Engineering: Wordpress , MS PowerAutomate , Salesforce , SharePoint , MS PowerApp , PowerBI',
     'Design-Pattern: Async, SOLID, DRY, KISS, MVC, Clean Architecture, TDD',
     'DevOps & Operations: GIT , CI/CD Pipeline',
   ],
