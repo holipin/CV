@@ -1,6 +1,6 @@
 export const PERSONAL_INFO = {
   name: 'Ho Li Pin, Lee',
-  role: 'Principal Systems Architect + Fullstack Developer',
+  role: 'Staff Software Engineer | Full Stack Developer | Solutions Engineer',
   tagline: 'Software Developer, System Engineer.',
   bio: 'With 20 years of cross-layer mastery spanning hardware, networks, databases, and end-to-end software development. Combining deep infrastructure expertise (IaaS, PaaS, SaaS) with a product-driven architect mindset, I transform fragmented workflows into resilient, lightweight, SOLID-principled applications—eliminating technical debt, empowering users, and cutting unnecessary CAPEX and operational waste.',
   location: 'Penang, Malaysia (Open to Remote Worldwide)',
